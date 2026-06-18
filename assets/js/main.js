@@ -137,7 +137,7 @@
       var text = encodeURIComponent(lines.join("\n"));
       var url = "https://wa.me/966565170626?text=" + text;
 
-      showToast("تم تجهيز طلبكِ — جارٍ فتح واتساب");
+      showToast("تم تجهيز طلبك — جارٍ فتح واتساب");
       form.reset();
       setTimeout(function () { window.open(url, "_blank"); }, 700);
     });
